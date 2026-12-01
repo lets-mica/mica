@@ -2,7 +2,7 @@
 
 ## 发行版本
 
-### v4.1.3 - 2026-10-26
+### v4.1.3 - 2026-12-01
 
 - feat(error): mica-lite 添加 MultipartException 处理，文件上传请求错误返回 400 和业务码，不再作为未知异常处理
 - feat(error): mica-core SystemCode 添加 MULTIPART_ERROR（文件上传请求错误）和 FILE_TOO_LARGE（上传文件超过大小限制）
@@ -12,6 +12,7 @@
 - fix(xss): mica-xss 修复 url 属性协议校验不全，javascript、vbscript、data 等危险协议被过滤，仅保留 http、https、ftp、mailto、tel 协议与相对地址
 - fix(xss): mica-xss 过滤 style 中的危险写法，javascript、vbscript、expression 等内容不再保留
 - feat(holidays): mica-holidays 内置节假日数据改为自动扫描 classpath 加载，年份从数据文件名解析（当前覆盖 2019 至 2027 年），新增年份只需放入 data/{year}_data.json，无需修改代码
+- feat(ip2region): mica-ip2region 同步 ip2region 最新版本支持 ipv4 xdb。
 
 ### v4.0.2 - 2026-02-06
 
