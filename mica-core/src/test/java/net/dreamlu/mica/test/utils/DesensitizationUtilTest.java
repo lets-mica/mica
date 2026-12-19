@@ -81,4 +81,12 @@ class DesensitizationUtilTest {
 		Assertions.assertEquals("eyJhbGciOiJIUz****2jxPwD-_-NfyN4", sensitive);
 	}
 
+	@Test
+	void customPadCharForFullMask() {
+		Assertions.assertEquals("####", DesensitizationUtil.sensitive("abcd", 0, 0, '#'));
+		Assertions.assertEquals("##", DesensitizationUtil.sensitive("abcd", 0, 0, '#', 2));
+		Assertions.assertEquals("###", DesensitizationUtil.sensitive("abc", 2, 1, '#'));
+		Assertions.assertEquals("***", DesensitizationUtil.sensitive("abc", 2, 2));
+	}
+
 }
