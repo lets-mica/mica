@@ -275,11 +275,11 @@ public class DesensitizationUtil {
 		// 全部脱敏
 		if (fromIndex == 0 && lastSize == 0) {
 			int padSiz = padSize > 0 ? padSize : length;
-			return StringUtil.repeat(CharPool.STAR, padSiz);
+			return StringUtil.repeat(padChar, padSiz);
 		}
 		int minLength = fromIndex + lastSize;
 		if (length <= minLength) {
-			return StringUtil.repeat(CharPool.STAR, length);
+			return StringUtil.repeat(padChar, length);
 		}
 		int toIndex = length - lastSize;
 		int padSiz = padSize > 0 ? padSize : toIndex - fromIndex;
